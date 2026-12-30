@@ -1,0 +1,51 @@
+:root{--bg:#07090E;--glass:rgba(17,22,34,.72);--line:rgba(255,255,255,.08);--text:#F1F5F9;--cyan:#38BDF8;--indigo:#818CF8;--amber:#FBBF24}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:8rem}
+body{margin:0;color:var(--text);font:1.2rem/1.65 "Plus Jakarta Sans",system-ui,sans-serif;background:radial-gradient(60rem 40rem at 10% 0,#38bdf82e,transparent),radial-gradient(60rem 50rem at 100% 60%,#818cf833,transparent),var(--bg);background-attachment:fixed}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.2}
+h1{font-size:clamp(2.4rem,7vw,5rem);margin:1rem 0}
+h2{font-size:1.9rem;margin:.3rem 0}
+a{color:var(--cyan)}
+#ambient-bg{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:.7rem 1.2rem;background:var(--glass);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.brand{font:700 1.4rem "Space Grotesk",sans-serif}
+.dot{display:inline-block;width:.8rem;height:.8rem;margin-right:.6rem;border-radius:50%;background:var(--cyan);box-shadow:0 0 16px 4px var(--cyan);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.4}}
+nav,.row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.pill{border:1px solid var(--amber);color:var(--amber);border-radius:99px;padding:.3rem 1rem;font-weight:800}
+button{font:inherit;font-weight:800;min-height:52px;padding:.5rem 1.5rem;border-radius:99px;cursor:pointer;color:var(--text);background:#111827;border:2px solid #475569}
+button:hover:not(:disabled){border-color:var(--cyan);box-shadow:0 0 20px #38bdf866}
+button:disabled{opacity:.5;cursor:default}
+button[aria-pressed=true],.tab[aria-current=page]{background:var(--cyan);border-color:var(--cyan);color:#041018}
+.btn{background:var(--indigo);border-color:var(--indigo);color:#07090E}
+.glow{background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 30px #38bdf899;transition:transform .2s}
+.real{background:#34D399;border-color:#34D399;color:#04140d}
+.fake{background:var(--amber);border-color:var(--amber);color:#1c1300}
+:focus-visible{outline:4px solid var(--amber);outline-offset:3px}
+.view{max-width:72rem;margin:auto;padding:1.5rem;animation:in .5s ease}
+@keyframes in{from{opacity:0;transform:translateY(1.5rem)}}
+.hero{min-height:75vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.glass{background:var(--glass);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:24px;padding:1.6rem;margin:1.2rem 0}
+.accent{border-left:4px solid var(--cyan);box-shadow:-8px 0 30px #38bdf826}
+#helix-stage{position:relative}
+.sticky{position:sticky;top:0;height:100vh;pointer-events:none}
+#helix-canvas{width:100%;height:100%}
+#stations{position:relative;margin-top:-80vh;padding-bottom:20vh}
+.station{width:42%;margin-bottom:30vh;transition:border-color .3s}
+.station:nth-child(even){margin-left:auto}
+.station.complete{border-color:var(--amber);box-shadow:0 0 30px #fbbf2433}
+.station.expanded{width:100%;position:relative}
+.check{display:flex;gap:1rem;align-items:center;min-height:52px}
+.check input{width:1.8rem;height:1.8rem;flex:none}
+.frame{position:relative;height:min(62vh,36rem);background:#000;border-radius:16px;overflow:hidden;border:1px solid #475569}
+.frame img{width:100%;height:100%;object-fit:contain;display:block}
+.frame.zooming{touch-action:none;cursor:crosshair}
+.lens{position:absolute;width:220px;height:220px;border-radius:50%;border:4px solid var(--cyan);box-shadow:0 0 30px #000;pointer-events:none;background-color:#000;background-repeat:no-repeat}
+.source{font-size:1rem;color:#CBD5E1;border-bottom:1px solid #334155;padding:.5rem 0 .8rem;margin-bottom:.8rem;overflow-wrap:anywhere}
+.reveal{animation:in .5s ease}
+progress{width:100%;height:14px;accent-color:var(--cyan)}
+.certificate{text-align:center;border:3px double var(--amber);border-radius:20px;padding:2rem}
+footer{text-align:center;padding:2rem}
+[hidden]{display:none!important}
+@media(max-width:52rem){.nav{position:static}.station{width:100%}#helix-canvas{opacity:.45}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
