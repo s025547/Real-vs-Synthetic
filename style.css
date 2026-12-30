@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#000;font:1.375rem/1.6 "Atkinson Hyperlegible",Verdana,sans-serif}
+header{border-bottom:4px solid #002b5c;padding:1rem}
+header,main,footer{max-width:52rem;margin:0 auto}
+.brand{font-size:1.75rem;font-weight:700;margin:0 0 .5rem;color:#002b5c}
+nav{display:flex;flex-wrap:wrap;gap:.5rem}
+nav a{padding:.6rem 1rem;border:2px solid #002b5c;color:#002b5c;text-decoration:none;font-weight:700}
+nav a[aria-current]{background:#002b5c;color:#fff}
+main,footer{padding:1.5rem 1rem}
+h1{font-size:2.5rem;line-height:1.2}
+h2{font-size:1.75rem;margin-bottom:.25rem}
+a{color:#00337a}
+footer{border-top:2px solid #000}
+button,.button{font:inherit;font-weight:700;min-height:3.5rem;padding:.6rem 1.4rem;background:#002b5c;color:#fff;border:3px solid #002b5c;border-radius:4px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.button:hover{background:#000}
+button:disabled{background:#555;border-color:#555;cursor:default}
+[hidden]{display:none!important}
+:focus-visible{outline:5px solid #b35c00;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin:1rem 0}
+#caption{font-size:1.6rem;font-weight:700}
+#frame{height:60vh;overflow:auto;border:3px solid #000;background:#000}
+#photo{display:block;width:100%;height:100%;object-fit:contain}
+#result{border-left:8px solid #002b5c;padding-left:1rem;margin:1rem 0}
+#result:empty{display:none}

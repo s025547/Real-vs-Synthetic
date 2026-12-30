@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice | Real vs. Synthetic</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><p class="brand">Real vs. Synthetic</p><nav><a href="index.html">Home</a><a href="practice.html" aria-current="page">Practice</a><a href="tips.html">How to spot fakes</a><a href="sources.html">Picture sources</a></nav></header>
+<main>
+<h1>Practice</h1>
+<p id="count" aria-live="polite"></p>
+<div id="game">
+<p id="caption"></p>
+<div id="frame" tabindex="0" aria-label="Picture. Scroll to move around when zoomed."><img id="photo" alt="Picture to judge"></div>
+<div class="row"><button id="out">Zoom out</button><button id="in">Zoom in</button><span id="level">100%</span></div>
+<div class="row"><button id="hintBtn">Show a hint</button><button id="infoBtn">About this file</button></div>
+<p id="extra" aria-live="polite"></p>
+<h2>What do you think?</h2>
+<div class="row answers"><button data-a="real">Real</button><button data-a="ai">Made by AI</button><button data-a="mis">Real photo, false caption</button></div>
+<div id="result" aria-live="polite"></div>
+<button id="next" hidden>Next picture</button>
+</div>
+</main>
+<footer>Made for older adults. Practice telling real photos from AI pictures.</footer>
+<script src="app.js"></script>
+</body>
+</html>
