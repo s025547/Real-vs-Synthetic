@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice | Real vs. Synthetic</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Merriweather:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap bar"><a class="brand" href="index.html">Real vs. Synthetic</a><nav><a href="index.html">Home</a><a href="practice.html" aria-current="page">Practice</a><a href="tips.html">Spot fakes</a><a href="sources.html">Picture sources</a></nav></div></header>
+<main><div class="wrap"><h1 id="pack"></h1><div id="game">
+<div class="status"><span id="count"></span><span id="points"></span></div>
+<div class="split game"><div><div id="frame" tabindex="0" aria-label="Picture. Scroll to move when zoomed."><img id="photo" alt="Picture to judge"></div>
+<div class="row"><button class="alt" id="out">Zoom out</button><button class="alt" id="in">Zoom in</button><span id="level"></span></div></div>
+<div class="panel"><p id="caption"></p>
+<div class="row"><button class="alt" id="hintBtn">Hint</button><button class="alt" id="infoBtn">Photo info</button></div><p id="extra" aria-live="polite"></p>
+<h2>How sure are you?</h2><div class="row" id="sure"><button class="alt" data-s="0">A guess</button><button class="alt" data-s="1">Fairly sure</button><button class="alt" data-s="2">Certain</button></div>
+<h2>Your answer</h2><div class="stack" id="answers"><button class="green" data-a="real">Real</button><button class="red" data-a="ai">Made by AI</button><button class="gold" data-a="mis">Real photo, false caption</button></div>
+<div id="result" aria-live="polite"></div><button id="next" hidden>Next picture</button></div></div></div></div></main>
+<footer><div class="wrap">Made for older adults. Practice telling real pictures from AI and false captions.</div></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
